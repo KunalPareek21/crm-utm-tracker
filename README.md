@@ -345,8 +345,7 @@ Go to **Plugins → Installed Plugins**, deactivate **CRM UTM Tracker**, then cl
 
 ## 👨‍💻 Author
 
-**Kunal Pareek** — [Perimattic](https://perimattic.com/)  
-🔗 [perimattic.com/our-team/kunal-pareek](https://perimattic.com/our-team/kunal-pareek/)
+**Kunal Pareek** 
 
 ---
 
@@ -359,6 +358,6 @@ See [LICENSE](https://www.gnu.org/licenses/gpl-2.0.html) for details.
 
 <div align="center">
 
-Made with ❤️ by [Perimattic](https://perimattic.com/) · GPL v2+ Licensed
+Made with ❤️ by [Kunal Pareek](https://www.linkedin.com/in/kunal-pareek-bba0a2225/) · GPL v2+ Licensed
 
 </div>
